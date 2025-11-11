@@ -1,0 +1,14 @@
+{
+  "id": "Demo",
+  "name": "Demo",
+  "version": "0.0.0",
+  "allowTelemetry": true,
+  "extensions": [
+    {
+      "name": "Demo",
+      "alias": "Demo",
+      "type": "bundle",
+      "js": "/App_Plugins/Demo/manifest.js"
+    }
+  ]
+}
